@@ -1,0 +1,31 @@
+import sentencepiece as spm
+import os
+
+data_dir = "/opt/data/private/lionel/transformer/data/bpe"
+os.makedirs(data_dir, exist_ok=True)
+
+# 英文 BPE
+spm.SentencePieceTrainer.train(
+    input=os.path.join(data_dir, "train.en"),
+    model_prefix=os.path.join(data_dir, "sp_en"),
+    vocab_size=10000,
+    model_type='bpe',
+    pad_id=0,
+    unk_id=1,
+    bos_id=2,
+    eos_id=3
+)
+
+# 德文 BPE
+spm.SentencePieceTrainer.train(
+    input=os.path.join(data_dir, "train.de"),
+    model_prefix=os.path.join(data_dir, "sp_de"),
+    vocab_size=10000,
+    model_type='bpe',
+    pad_id=0,
+    unk_id=1,
+    bos_id=2,
+    eos_id=3
+)
+
+print("✅ BPE models generated: sp_en.model, sp_de.model")

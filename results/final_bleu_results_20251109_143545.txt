@@ -1,0 +1,90 @@
+📘 Transformer Evaluation Results
+======================================================================
+
+Model: model_heads8_layers4_posTrue.pth
+Config: heads=8, layers=4, pos_enc=True
+BLEU = 4.80
+Time = 6.40 min
+
+Sample Translations:
+[SRC] Several years ago here at TED, Peter Skillman introduced a design challenge called the marshmallow challenge.
+[PRED] Vor einigen Jahren hat Peter Sillman eine Herausforderung namens Peter Sillman Sillman, eine Herausforderung namens Peter Sillman.amp;s.s..
+[REF] Vor einigen Jahren, hier bei TED, stellte Peter Skillman einen Design-Wettbewerb namens "Die Marshmallow-Herausforderung" vor. ⁇ 
+
+[SRC] And the idea's pretty simple: Teams of four have to build the tallest free-standing structure out of 20 sticks of spaghetti, one yard of tape, one yard of string and a marshmallow.
+[PRED] Und die Idee, die Yards zu bauen, ist ziemlich einfach, die vier Yardi-Shetti-Sau-Sau-Sau-Sau-Sau-Sau-Sau-Licht-
+[REF] Die Idee ist ziemlich einfach. Vierer-teams müssen die größtmögliche freistehende Struktur mit 20 Spaghetti, ca. 1m Klebeband, ca. 1m Faden und einem Marshmallow bauen. ⁇ 
+
+[SRC] The marshmallow has to be on top.
+[PRED] Die obere Spitze muss auf dem Mars sein. Das oberetwas muss auf dem Marshmallows. Das
+[REF] Der Marshmallow muss oben drauf sein. ⁇ 
+
+----------------------------------------------------------------------
+
+Model: model_heads4_layers4_posTrue.pth
+Config: heads=4, layers=4, pos_enc=True
+BLEU = 5.08
+Time = 6.46 min
+
+Sample Translations:
+[SRC] Several years ago here at TED, Peter Skillman introduced a design challenge called the marshmallow challenge.
+[PRED] Vor einigen Jahren hat Peter Sillman Sillman eine Herausforderung namens Sillman-Sharakterielle Herausforderung vorgestellt.
+[REF] Vor einigen Jahren, hier bei TED, stellte Peter Skillman einen Design-Wettbewerb namens "Die Marshmallow-Herausforderung" vor. ⁇ 
+
+[SRC] And the idea's pretty simple: Teams of four have to build the tallest free-standing structure out of 20 sticks of spaghetti, one yard of tape, one yard of string and a marshmallow.
+[PRED] Und die Idee: Die Idee der Roten, die vier von Ihnen haben, die vier von einem einfachen Rang-Shirtsparks, die eine der vier- und vier- und vier-seitigen Stöcke aus einem Hafen
+[REF] Die Idee ist ziemlich einfach. Vierer-teams müssen die größtmögliche freistehende Struktur mit 20 Spaghetti, ca. 1m Klebeband, ca. 1m Faden und einem Marshmallow bauen. ⁇ 
+
+[SRC] The marshmallow has to be on top.
+[PRED] Die Top-Show muss auf der Marshmallow sein. Der Marshmallow. Der Marshmallow. Der Marshmallow
+[REF] Der Marshmallow muss oben drauf sein. ⁇ 
+
+----------------------------------------------------------------------
+
+Model: model_heads2_layers4_posTrue.pth
+Config: heads=2, layers=4, pos_enc=True
+BLEU = 4.61
+Time = 6.60 min
+
+Sample Translations:
+[SRC] Several years ago here at TED, Peter Skillman introduced a design challenge called the marshmallow challenge.
+[PRED] Vor Jahren hat Peter Sillman vor einem TED-Laborator namens "Dewetterman" genannt. Das hier vor
+[REF] Vor einigen Jahren, hier bei TED, stellte Peter Skillman einen Design-Wettbewerb namens "Die Marshmallow-Herausforderung" vor. ⁇ 
+
+[SRC] And the idea's pretty simple: Teams of four have to build the tallest free-standing structure out of 20 sticks of spaghetti, one yard of tape, one yard of string and a marshmallow.
+[PRED] Und die Idee ist, dass die Idee von vier Yards-Parks eine ziemlich einfache Idee haben, eine der vier-Grad-Grad-Grad-Grad-Grad-Grad-Galer-Galer
+[REF] Die Idee ist ziemlich einfach. Vierer-teams müssen die größtmögliche freistehende Struktur mit 20 Spaghetti, ca. 1m Klebeband, ca. 1m Faden und einem Marshmallow bauen. ⁇ 
+
+[SRC] The marshmallow has to be on top.
+[PRED] Die Top-Funktion muss auf dem Mars sein. Das Mars ist auf dem Marshmall. Das Mars muss auf dem Marshmallowsal auf dem Mars ist auf
+[REF] Der Marshmallow muss oben drauf sein. ⁇ 
+
+----------------------------------------------------------------------
+
+Model: model_heads8_layers4_posFalse.pth
+Config: heads=8, layers=4, pos_enc=False
+BLEU = 4.20
+Time = 6.43 min
+
+Sample Translations:
+[SRC] Several years ago here at TED, Peter Skillman introduced a design challenge called the marshmallow challenge.
+[PRED] Vor einigen Jahren hat Peter Sillman vor einem Plan in der Herausforderung vorgestellt, die Herausforderung des Mars-Calltans-Palizens.
+[REF] Vor einigen Jahren, hier bei TED, stellte Peter Skillman einen Design-Wettbewerb namens "Die Marshmallow-Herausforderung" vor. ⁇ 
+
+[SRC] And the idea's pretty simple: Teams of four have to build the tallest free-standing structure out of 20 sticks of spaghetti, one yard of tape, one yard of string and a marshmallow.
+[PRED] Und eine der vier Arten von Kauketten, die sich aus dem Marshmaterial anstellt, ist eine ziemlich einfache Idee: eine der vier-dimensionalen und mauce-m-Sauce-Gruppe..
+[REF] Die Idee ist ziemlich einfach. Vierer-teams müssen die größtmögliche freistehende Struktur mit 20 Spaghetti, ca. 1m Klebeband, ca. 1m Faden und einem Marshmallow bauen. ⁇ 
+
+[SRC] The marshmallow has to be on top.
+[PRED] Der Gipfel muss auf dem Mars sein. Der Mars muss auf dem Mars muss auf dem Mars. Der Gipfel sein. Der Gipfel sein
+[REF] Der Marshmallow muss oben drauf sein. ⁇ 
+
+----------------------------------------------------------------------
+
+
+📊 Final BLEU Summary
+======================================================================
+model_heads8_layers4_posTrue.pth              BLEU = 4.80
+model_heads4_layers4_posTrue.pth              BLEU = 5.08
+model_heads2_layers4_posTrue.pth              BLEU = 4.61
+model_heads8_layers4_posFalse.pth             BLEU = 4.20
